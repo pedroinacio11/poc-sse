@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+spring:
+  threads:
+    virtual:
+      enabled: true
+
+proposta-core:
+  base-url: http://localhost:8081
